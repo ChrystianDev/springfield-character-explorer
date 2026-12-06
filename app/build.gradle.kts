@@ -24,8 +24,8 @@ android {
      *   la nueva versión; si no, se bloquea a usuarios que aún no pueden actualizar.
      * - Comprobarlo en Logcat (tag "ForceUpdate"): min_version_code = X, source = REMOTE.
      */
-    val psVersionCode = 5
-    val psVersionName = "1.1.0"
+    val psVersionCode = 11
+    val psVersionName = "1.2.0"
     val psVersionNameSuffix = "-demo"
 
     namespace = "com.mobilitydevai.sce"
